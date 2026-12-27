@@ -6,9 +6,12 @@ public class EmployeeMain {
         employee.lastName = "Doe";
         employee.age = 30;
         // employee.gender = 'M';
-
+        
+        employee.salary = 34.55;
 
         System.out.println("My Age is: " + employee.getAge());
+
+        
 
 
     }
