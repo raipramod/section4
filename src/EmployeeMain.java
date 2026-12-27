@@ -5,11 +5,10 @@ public class EmployeeMain {
         employee.firstName = "John";
         employee.lastName = "Doe";
         employee.age = 30;
-        employee.gender = 'M';
+        // employee.gender = 'M';
 
 
         System.out.println("My Age is: " + employee.getAge());
-        System.out.println(employee.getGender());
-        System.out.println(employee.getGender());
+
     }
 }
