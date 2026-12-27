@@ -3,15 +3,18 @@ public class Employee {
     String firstName;
     String lastName;
     byte age;
-    char gender;
+    //char gender;
+
+    double salary;
+
 
     public byte getAge(){
         return age;
     }
 
-    public char getGender(){
-        return gender;
-    }
+//    public char getGender(){
+//        return gender;
+//    }
 
 
 
