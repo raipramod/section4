@@ -5,7 +5,7 @@ public class Employee {
     byte age;
     char gender;
 
-    public byte getage(){
+    public byte getAge(){
         return age;
     }
 
