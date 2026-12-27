@@ -16,7 +16,7 @@ public class Employee {
 //        return gender;
 //    }
 
-    public double getSalary
-    
+    public double getSalary(){
+    return 32.4;
     }
 }
